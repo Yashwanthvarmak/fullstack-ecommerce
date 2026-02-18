@@ -1,0 +1,127 @@
+/* ─── Alveo Orders ─── */
+
+.orders-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 48px 40px 80px;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 40px;
+}
+
+.order-card {
+  background: var(--white);
+  padding: 28px 32px;
+  border: 1px solid var(--border);
+  transition: border-color 0.2s;
+}
+
+.order-card:hover {
+  border-color: var(--black);
+}
+
+.order-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.order-id {
+  font-size: 0.66rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 4px;
+}
+
+.order-date {
+  font-size: 0.76rem;
+  color: var(--warm-gray);
+  font-weight: 300;
+}
+
+.order-status-badge {
+  padding: 5px 14px;
+  font-size: 0.6rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.status-pending    { background: #faf6ee; color: #a07030; }
+.status-processing { background: var(--cream); color: var(--mid-gray); }
+.status-shipped    { background: #f0f4f8; color: #3a5a7a; }
+.status-delivered  { background: #f0f6f1; color: var(--success); }
+.status-cancelled  { background: #faf4f4; color: var(--danger); }
+
+.order-items-preview {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.order-item-preview-img {
+  width: 56px;
+  height: 72px;
+  object-fit: cover;
+  background: var(--light-gray);
+}
+
+.order-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+.order-total {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--black);
+}
+
+.view-order-btn {
+  padding: 9px 20px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--black);
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: var(--font-sans);
+}
+
+.view-order-btn:hover {
+  background: var(--black);
+  color: var(--white);
+  border-color: var(--black);
+}
+
+.empty-orders {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.empty-orders-icon {
+  font-size: 2.5rem;
+  margin-bottom: 24px;
+  opacity: 0.25;
+}
+
+@media (max-width: 600px) {
+  .orders-page { padding: 28px 20px; }
+  .order-card { padding: 20px; }
+}

@@ -1,0 +1,141 @@
+/* ─── Alveo Reviews ─── */
+
+.reviews-section {
+  margin-top: 64px;
+  border-top: 1px solid var(--border);
+  padding-top: 48px;
+}
+
+.reviews-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.reviews-header h2 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--black);
+  letter-spacing: 0.02em;
+}
+
+.write-review-btn {
+  padding: 10px 22px;
+  background: transparent;
+  color: var(--black);
+  border: 1px solid var(--black);
+  font-size: 0.64rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: var(--font-sans);
+}
+
+.write-review-btn:hover {
+  background: var(--black);
+  color: var(--white);
+}
+
+.review-form {
+  background: var(--cream);
+  padding: 28px;
+  margin-bottom: 32px;
+  border: 1px solid var(--border);
+}
+
+.review-form .form-group {
+  margin-bottom: 18px;
+}
+
+.review-form label {
+  display: block;
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--mid-gray);
+  margin-bottom: 8px;
+}
+
+.review-form select,
+.review-form textarea {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  font-size: 0.86rem;
+  outline: none;
+  font-family: var(--font-sans);
+  color: var(--black);
+  transition: border-color 0.2s;
+}
+
+.review-form select:focus,
+.review-form textarea:focus {
+  border-color: var(--black);
+}
+
+.review-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.review-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 24px 28px;
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.reviewer-name {
+  font-weight: 500;
+  color: var(--black);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+}
+
+.review-stars {
+  color: var(--accent);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+}
+
+.review-date {
+  font-size: 0.7rem;
+  color: var(--warm-gray);
+  margin-left: auto;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+}
+
+.review-comment {
+  font-size: 0.84rem;
+  color: var(--mid-gray);
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+.no-reviews-msg {
+  color: var(--warm-gray);
+  font-size: 0.84rem;
+  padding: 32px 0;
+  font-weight: 300;
+  font-style: italic;
+}
